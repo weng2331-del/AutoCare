@@ -1,0 +1,7 @@
+{
+  "name": "AutoCare AI Workshop Manager",
+  "description": "A comprehensive car workshop management system with role-based AI insights for customers, staff, and administrators.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
